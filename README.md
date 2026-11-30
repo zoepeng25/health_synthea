@@ -32,9 +32,22 @@ Across **$15.86M** in total annual medical claims (977 active members):
 | **Preventive (1+ Wellness Visit)** | 782 | 104 | 133.0 | 108.7 | $682.67 | $13,914.08 |
 | **Non-Preventive (0 Wellness Visits)** | 195 | 27 | 138.5 | 87.2 | $660.41 | $25,550.96 |
 
-* **Lower ER Rate & Total Cost:** Members completing at least one annual preventive wellness visit (80% of the active population) recorded lower ER utilization (**133.0 vs. 138.5 visits per 1,000**) and **45.5% lower average total annual spend** (**$13,914 vs. $25,551**) compared to members with zero preventive visits.
-* **Actuarial Caveat (Selection & Age Mix):** The preventive cohort showed slightly higher inpatient admissions (**108.7 vs. 87.2 per 1,000**), reflecting that older or chronic-care patients engaging regularly with primary care also undergo scheduled inpatient procedures—highlighting the need for age-band and risk-score stratification when evaluating care-management ROI.
+#### Age-Band Stratification (Follow-Up Deep Dive)
+When looking at the overall population results above, the difference in ER utilization between the preventive and non-preventive cohorts was much smaller than expected (**133.0 vs. 138.5 visits per 1,000**—only a ~4% difference), while inpatient admissions were actually slightly higher for the preventive group (**108.7 vs. 87.2**). To see whether age mix was masking a bigger gap within specific life stages, I stratified the cohorts by age band:
 
+| Age Band | Cohort | Members | ER Visits / 1,000 | Inpatient Admits / 1,000 | Avg Total Spend |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **Pediatric (0–17)** | Preventive (1+ Wellness) | 196 | 86.7 | 15.3 | $12,286.19 |
+| **Pediatric (0–17)** | Non-Preventive (0 Wellness) | 15 | 200.0 | 0.0 | $22,350.57 |
+| **Young Adult (18–44)** | Preventive (1+ Wellness) | 220 | 131.8 | 63.6 | $16,188.67 |
+| **Young Adult (18–44)** | Non-Preventive (0 Wellness) | 120 | 133.3 | 25.0 | $28,181.28 |
+| **Older Adult (45–64)** | Preventive (1+ Wellness) | 224 | 107.1 | 174.1 | $9,455.58 |
+| **Older Adult (45–64)** | Non-Preventive (0 Wellness) | 43 | 116.3 | 279.1 | $8,577.28 |
+| **Senior (65+)** | Preventive (1+ Wellness) | 142 | 239.4 | 204.2 | $19,670.14 |
+| **Senior (65+)** | Non-Preventive (0 Wellness) | 17 | 176.5 | 117.6 | $52,741.37 |
+
+* **Working-Age Adults Confirm the Small ER Gap:** Within the largest adult age brackets (`18–44` and `45–64`), ER utilization remained nearly identical regardless of wellness visits (**131.8 vs. 133.3** for ages 18–44; **107.1 vs. 116.3** for ages 45–64), confirming that preventive visits alone did not substantially lower ER frequency in this population.
+* **Inpatient Savings in Middle Age & Credibility Limits:** Breaking out age bands revealed that for older working adults (`45–64`), preventive care coincided with **37.6% lower inpatient admissions** (**174.1 vs. 279.1 per 1,000**). Meanwhile, the sharp swings in the non-preventive Pediatric (`n=15`) and Senior (`n=17`) groups highlight small-sample credibility limitations where just a few high-cost claimants heavily skew averages.
 ---
 
 ## Repository Structure
