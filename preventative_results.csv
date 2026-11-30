@@ -1,0 +1,3 @@
+"cohort","total_members","total_er_visits","er_visits_per_1000","inpatient_admits_per_1000","avg_er_spend_per_member","avg_total_spend_per_member"
+Preventive Cohort (1+ Wellness Visit),782,104,133.0,108.7,682.67,13914.08
+Non-Preventive Cohort (0 Wellness Visits),195,27,138.5,87.2,660.41,25550.96
