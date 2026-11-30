@@ -1,0 +1,9 @@
+"age_band","cohort","members","er_visits_per_1000","inpatient_admits_per_1000","avg_total_spend"
+"1. Pediatric (0-17)",Preventive (1+ Wellness),196,86.7,15.3,12286.19
+"1. Pediatric (0-17)",Non-Preventive (0 Wellness),15,200.0,0.0,22350.57
+"2. Young Adult (18-44)",Preventive (1+ Wellness),220,131.8,63.6,16188.67
+"2. Young Adult (18-44)",Non-Preventive (0 Wellness),120,133.3,25.0,28181.28
+"3. Older Adult (45-64)",Preventive (1+ Wellness),224,107.1,174.1,9455.58
+"3. Older Adult (45-64)",Non-Preventive (0 Wellness),43,116.3,279.1,8577.28
+"4. Senior (65+)",Preventive (1+ Wellness),142,239.4,204.2,19670.14
+"4. Senior (65+)",Non-Preventive (0 Wellness),17,176.5,117.6,52741.37
